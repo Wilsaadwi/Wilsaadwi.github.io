@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #f5f5f5;
+    padding: 40px;
+}
+
+/* GRID */
+.projects{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.project-card{
+    position: relative;
+    height: 380px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+    cursor: pointer;
+}
+
+.project-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+/* BADGE */
+.badge{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #fff;
+    z-index: 2;
+}
+
+.badge.ongoing{
+    background: #f5a623;
+}
+
+.badge.finished{
+    background: #2ecc71;
+}
+
+/* OVERLAY */
+.overlay{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.75),
+        rgba(0,0,0,.2),
+        transparent
+    );
+    color: #fff;
+}
+
+.overlay h3{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.overlay p{
+    font-size: 14px;
+    margin-bottom: 8px;
+    opacity: .9;
+}
+
+.location{
+    font-size: 13px;
+    opacity: .8;
+}
+
+/* HOVER EFFECT */
+.project-card:hover img{
+    transform: scale(1.08);
+}

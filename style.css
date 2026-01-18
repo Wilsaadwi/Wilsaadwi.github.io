@@ -1,0 +1,203 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+
+.navbar {
+    position: absolute;
+    top: 30px;
+    right: 80px;
+    z-index: 100;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: #000;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #0057ff;
+}
+
+/* ================= LAYOUT ================= */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ================= KIRI ================= */
+.left-bg {
+    width: 460px;
+    background-color: #e9dfd3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CARD */
+.profile-card {
+    width: 380px;
+    height: 560px;
+    background-color: #f6eee6;
+    padding: 50px 30px;
+    text-align: center;
+    transform: translateX(100px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* FOTO */
+.profile-image {
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* NAMA */
+.name {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* GARIS */
+.line {
+    width: 48px;
+    height: 3px;
+    background-color: #000;
+    margin: 22px auto;
+}
+
+/* JOB */
+.job {
+    font-size: 13px;
+    letter-spacing: 2.2px;
+}
+
+/* SOSIAL */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-weight: 600;
+}
+
+.social-icons a {
+    text-decoration: none;
+    color: #000;
+}
+
+/* ================= KANAN ================= */
+.content {
+    flex: 1;
+    background-color: #fff;
+    padding: 140px 100px;
+}
+
+.content h1 {
+    font-size: 74px;
+    font-weight: 700;
+}
+
+.content h3 {
+    font-size: 18px;
+    font-weight: 400;
+    margin: 18px 0 38px;
+}
+
+/* BUTTON */
+.buttons {
+    margin-bottom: 38px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 36px;
+    margin-right: 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background-color: #0057ff;
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background-color: #003ecb;
+}
+
+.btn.outline {
+    border: 2px solid #000;
+    color: #000;
+}
+
+.btn.outline:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+/* PARAGRAF */
+.paragraph {
+    max-width: 540px;
+    font-size: 15px;
+    line-height: 1.75;
+    color: #333;
+    margin-bottom: 24px;
+}
+
+
+/* FOOTER */
+footer {
+    position: fixed;
+    bottom: 30px;
+    right: 60px;
+    display: flex;
+    gap: 60px;
+    font-size: 13px;
+    text-align: left;
+}
+
+footer div {
+    line-height: 1.6;
+}
+
+footer i {
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+
+
+
+
+
+
+
+
+
+
